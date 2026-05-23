@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url("HD-wallpaper-black-triangles-texture-black-abstract-background-geometric-texture-abstraction-creative-black-texture-thumbnail.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    color: white;
+    font-family: Arial;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 80px;
+}
+
+.navbar ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.navbar ul li{
+    color: white;
+    font-size: 20px;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 80px;
+    min-height: 100vh;
+}
+
+.left h1{
+    font-size: 80px;
+    letter-spacing: 5px;
+}
+
+.left h2{
+    font-size: 50px;
+    color: grey;
+    letter-spacing: 10px;
+}
+
+.left p{
+    margin-top: 20px;
+    font-size: 22px;
+    color: lightgray;
+}
+
+.right img{
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 100%;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.about{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 100px 80px;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(5px);
+}
+
+.about h1{
+    font-size: 60px;
+    margin-bottom: 30px;
+}
+
+.about p{
+    font-size: 24px;
+    line-height: 1.8;
+    color: lightgray;
+    max-width: 900px;
+}
+
+.portfolio{
+    min-height: 100vh;
+    padding: 100px 80px;
+    background: #111;
+}
+
+.portfolio h1{
+    font-size: 60px;
+    margin-bottom: 50px;
+}
+
+.projects{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card{
+    background: #1b1b1b;
+    padding: 30px;
+    width: 300px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    background: #222;
+}
+
+.card h2{
+    margin-bottom: 15px;
+}
+
+.card p{
+    color: lightgray;
+    line-height: 1.6;
+}
+
+.contact{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 100px 80px;
+    background: black;
+}
+
+.contact h1{
+    font-size: 60px;
+    margin-bottom: 40px;
+}
+
+.contact p{
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: lightgray;
+}
+
+.about p,
+.portfolio p,
+.contact p{
+    font-size: 22px;
+    line-height: 1.8;
+    color: lightgray;
+}
+
+.about h1,
+.portfolio h1,
+.contact h1{
+    font-size: 60px;
+    margin-bottom: 30px;
+}
